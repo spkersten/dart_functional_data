@@ -1,3 +1,7 @@
+## Unreleased
+
+- Require Dart 3.0 or later.
+
 ## 1.2.0
 
 - Sets Dart SDK constraint to `>=2.19.0 <4.0.0`
